@@ -1,0 +1,16 @@
+review,expected_label,predicted_label,correct
+I absolutely loved the teaching experience,Positive,Positive,True
+The product quality is excellent,Positive,Positive,True
+Very helpful and friendly staff,Positive,Positive,True
+I am happy with this purchase,Positive,Positive,True
+The service was amazing,Positive,Positive,True
+The product is terrible,Negative,Negative,True
+I am disappointed with the service,Negative,Negative,True
+Very poor teaching quality,Negative,Negative,True
+I hate this product,Negative,Negative,True
+The experience was frustrating,Negative,Negative,True
+The product is okay,Neutral,Neutral,True
+The service was average,Neutral,Neutral,True
+Nothing special about this product,Neutral,Neutral,True
+The class was conducted today,Neutral,Neutral,True
+I received the product yesterday,Neutral,Neutral,True
